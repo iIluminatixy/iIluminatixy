@@ -95,7 +95,7 @@ Gaming has shaped me in ways beyond entertainment. BGMI sharpened my tactical th
 
 <div align="center">
 
-### 🎯 "Code is like humor. When you have to explain it, it's bad." – Cory House
+### 🎯 "Code is like humor. When you have to explain it, it's bad."
 
 **Thank you for visiting my profile! 😊**
 
